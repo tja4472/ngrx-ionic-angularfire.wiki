@@ -13,3 +13,14 @@ constructor(private _store: Store<AppState>) {
 common use-case for this is when you map these handlers to ngrx actions, merge them and subscribe them to your store, which means that clicking button will essentially dispatch an action to the store, see #173 (comment)> 
 
 https://github.com/ngrx/store/issues/296#issuecomment-291780143
+
+
+  /*
+  Best practice is to provide the user as part of the payload as mentioned
+  instead of selecting it from the state in the effect. This keeps the Effect
+  pure and easier to test. You can also write a selector that composes the two
+  pieces of data together for your action.
+  https://github.com/ngrx/platform/issues/496#issuecomment-337781385
+  */
+
+
