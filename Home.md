@@ -24,3 +24,5 @@ https://github.com/ngrx/store/issues/296#issuecomment-291780143
   */
 
 
+https://github.com/piotrwitek/react-redux-typescript-guide/blob/master/README.md#state-with-type-level-immutability
+
