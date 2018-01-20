@@ -1,3 +1,13 @@
+## Model
+```typescript
+export interface Gizmo {
+  readonly description: string;
+  readonly id: string;
+  readonly name: string;
+}
+```
+
+
 https://angular.io/guide/styleguide#interfaces
 
 Do name an interface using upper camel case.
