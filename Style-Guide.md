@@ -1,4 +1,5 @@
 ## Model
+
 ```typescript
 export interface Gizmo {
   readonly description: string;
@@ -6,7 +7,6 @@ export interface Gizmo {
   readonly name: string;
 }
 ```
-
 
 https://angular.io/guide/styleguide#interfaces
 
