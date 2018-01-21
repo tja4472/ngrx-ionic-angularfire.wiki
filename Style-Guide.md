@@ -8,6 +8,33 @@ export interface Gizmo {
 }
 ```
 
+## Action
+
+```typescript
+// tslint:disable:max-classes-per-file
+import { Action } from "@ngrx/store";
+
+import { Gizmo } from "./gizmo.model";
+
+export enum GizmoActionTypes {
+  //
+  DATABASE_DELETE_ITEM = "[Gizmo] (Database) Delete Item",
+  DATABASE_LISTEN_FOR_ADDED_ITEMS = "[Gizmo] (Database) Listen For Added Items"
+}
+
+export class DatabaseDeleteItem implements Action {
+  public readonly type = GizmoActionTypes.DATABASE_DELETE_ITEM;
+
+  constructor(public payload: { id: string; userId: string }) {}
+}
+
+export class DatabaseListenForAddedItems implements Action {
+  public readonly type = GizmoActionTypes.DATABASE_LISTEN_FOR_ADDED_ITEMS;
+}
+
+export type GizmoActions = DatabaseDeleteItem | DatabaseListenForAddedItems;
+```
+
 https://angular.io/guide/styleguide#interfaces
 
 Do name an interface using upper camel case.
