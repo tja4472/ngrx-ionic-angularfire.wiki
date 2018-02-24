@@ -79,3 +79,4 @@ Test ? expr1 : expr2;
 ```
 aa
 bb
+cc
