@@ -78,3 +78,4 @@ Test ? expr1 : expr2;
  id: reference.key != null ? reference.key : '',
 ```
 aa
+bb
